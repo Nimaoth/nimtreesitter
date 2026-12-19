@@ -1,5 +1,17 @@
 */treesitter
-*/treesitter_*
+*/treesitter_*/**
+# Sources of builtin languages are downloaded by nimtreesitter.nimble, the bindings are part of the repo
+!/treesitter_c/treesitter_c/c.nim
+!/treesitter_c/treesitter_c/c.h
+!/treesitter_nim/treesitter_nim/nim.nim
+!/treesitter_nim/treesitter_nim/nim.h
+!/treesitter_javascript/treesitter_javascript/javascript.nim
+!/treesitter_javascript/treesitter_javascript/javascript.h
+!/treesitter_json/treesitter_json/json.nim
+!/treesitter_json/treesitter_json/json.h
+!/treesitter_markdown/treesitter_markdown/markdown.nim
+!/treesitter_markdown/treesitter_markdown/markdown_inline.nim
+!/treesitter_markdown/treesitter_markdown/markdown.h
 nimcache
 *.exe
 *.swp
